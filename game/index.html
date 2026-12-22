@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lantern Harbor Grand Prix — a kart racer</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="stage">
+  <canvas id="game" width="1280" height="720" aria-label="Lantern Harbor Grand Prix kart racing game"></canvas>
+  <div id="toolbar">
+    <button id="btn-start" type="button">Start race</button>
+    <button id="btn-item" type="button">Use item (Space)</button>
+    <button id="btn-pause" type="button">Pause (P)</button>
+    <button id="btn-mute" type="button">Mute (M)</button>
+    <button id="btn-restart" type="button">Restart (R)</button>
+  </div>
+  <p id="hint">Drive: WASD / arrow keys &middot; Drift: Shift &middot; Item: Space &middot; Pause: P &middot; Mute: M &middot; Restart: R &middot; or hold the mouse on the left / right half of the track to steer</p>
+</main>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
